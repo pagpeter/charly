@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/peter/charly"
+	"github.com/pagpeter/charly"
 )
 
 func main() {

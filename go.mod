@@ -1,3 +1,3 @@
-module github.com/peter/charly
+module github.com/pagpeter/charly
 
 go 1.22
